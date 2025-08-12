@@ -1,0 +1,279 @@
+ body {
+      font-family: "Roboto", sans-serif;
+
+      padding: 40px;
+      background-color: #fff;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+
+    .cart-container {
+      max-width: 1100px;
+      margin: auto;
+      border: 1px solid #000;
+      border-radius: 20px;
+      padding: 30px;
+      text-align: left;
+    }
+
+    .cart-header {
+      display: flex;
+      justify-content: space-between;
+      font-weight: bold;
+      font-size: 18px;
+      padding: 0 20px;
+      margin-bottom: 20px;
+    }
+
+    .cart-item {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 0 20px;
+    }
+
+    .product-info {
+      flex: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .product-info img {
+      width: 300px;
+      height: auto;
+      border-radius: 15px;
+    }
+
+    .product-info p {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .quantity, .unit-price, .total-price {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-size: 16px;
+    }
+
+    .gst-note {
+      font-size: 12px;
+      color: #333;
+      margin-top: 5px;
+    }
+
+    @media (max-width: 768px) {
+      .cart-header,
+      .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .product-info img {
+        width: 100%;
+      }
+
+      .quantity, .unit-price, .total-price {
+        align-items: flex-start;
+      }
+    }
+    .button {
+      display: inline-block;
+      margin: 15px auto;
+      padding: 14px 30px;
+      font-size: 16px;
+      font-weight: bold;
+      background-color: #d59573;
+      color: #000;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .button:hover {
+      background-color: #c27d5a;
+    }
+
+    .footer {
+      margin-top: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .footer img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+    }
+
+    .footer-text {
+      text-align: left;
+    }
+
+    .footer-text h3 {
+      font-weight: bold;
+      margin: 0;
+      font-size: 20px;
+    }
+
+    .footer-text p {
+      margin: 0;
+      font-size: 14px;
+    }
+    
+    .summary-box {
+      display: inline-block;
+      text-align: left;
+      border: 1px solid #000;
+      margin: 10px auto;
+      padding: 10px 20px;
+      font-weight: bold;
+      font-size: 18px;
+      width: 300px;
+      display: flex;
+      justify-content: space-between;
+    }
+.box{
+    margin-right:800px;
+}
+.nav li a {
+
+    padding: 12px;
+    color: black;
+}
+
+.nav {
+    margin-left: 350px;
+    gap: 30px;
+    color:black;
+    height: 70px;
+    padding:12px;
+
+}
+th, td {
+  border-style: hidden;
+  margin-left:200px;
+}
+.table{
+    margin-left: 30px;
+    font-size:27px;
+}
+
+
+
+.socialmedia{
+  display: grid;
+  grid-template-columns: repeat(3,2fr);
+  margin-left:1200px;
+  height: 100px;
+  gap:30px;
+  
+  
+  
+}
+.play{
+  border:1px solid black;
+  width:300px;
+  border-radius: 12px;
+
+  
+}
+.play {
+      display: flex;
+      justify-content: space-between;
+      margin-left:12px;
+
+      
+
+    }
+    .play p{
+        margin-right: 100px;
+    }
+
+    .play img {
+      width: 60px;
+      height: auto;
+    }
+    .fle{
+      display: flex;
+      justify-content: space-between;
+      
+      
+      
+      
+    }
+    .fle h1{
+        font-size: 30px;
+    }
+    .app{
+      display: flex;
+      justify-content: space-between;
+      border:1px solid black;
+      border-radius: 12px;
+        width:300px;
+        
+
+    }
+.app p{
+    margin-right:100px;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  color: #000;
+}
+
+.contact-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.tagline {
+  font-weight: bold;
+  font-size: 1.2em;
+  margin: 10px 0 30px;
+}
+
+.contact-container {
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.contact-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: #d79573;
+  padding: 20px;
+  border-radius: 20px;
+  width: 250px;
+  box-sizing: border-box;
+}
+
+.card .icon {
+  font-size: 30px;
+  display: block;
+  margin-bottom: 10px;
+}

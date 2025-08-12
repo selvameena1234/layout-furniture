@@ -1,0 +1,62 @@
+.nav li a {
+
+    padding: 12px;
+    color: black;
+}
+
+.nav {
+    margin-left: 350px;
+    gap: 30px;
+    color:black;
+    height: 70px;
+    padding:12px;
+
+}
+body {
+      font-family: Arial, sans-serif;
+      padding: 40px;
+    }
+
+    .order-info {
+      margin-bottom: 30px;
+    }
+
+    .order-info h2 {
+      margin: 0;
+    }
+
+    .order-info p {
+      margin: 5px 0;
+    }
+
+    .timeline {
+      border-left: 4px solid green;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .step {
+      margin: 20px 0;
+      position: relative;
+    }
+
+    .step::before {
+      content: '';
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 2px solid green;
+      background-color: white;
+      position: absolute;
+      left: -30px;
+      top: 0;
+    }
+
+    .step.completed::before {
+      background-color: green;
+      content: '✓';
+      color: white;
+      text-align: center;
+      line-height: 16px;
+      font-size: 12px;
+    }

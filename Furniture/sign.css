@@ -1,0 +1,228 @@
+ body {
+      font-family: "Roboto", sans-serif;
+      padding: 30px;
+      background-color: #fff;
+    }
+
+    .container {
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+.nav li a {
+
+    padding: 12px;
+    color: black;
+}
+
+.nav {
+    margin-left: 350px;
+    gap: 30px;
+    color:black;
+    padding:12px;
+        height: 70px;
+
+  
+
+}
+    .box {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    h2 {
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 12px;
+      background-color: #d7966e;
+      border: none;
+      border-radius: 10px;
+      margin-top: 5px;
+      font-size: 16px;
+    }
+
+    .order-summary {
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .order-summary h3 {
+      margin-bottom: 10px;
+    }
+
+    .total-box {
+      background-color: #d7966e;
+      color: #000;
+      font-size: 18px;
+      padding: 10px;
+      border-radius: 10px;
+      margin-top: 10px;
+      text-align: right;
+    }
+
+    .payment-methods {
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    .payment-methods label {
+      display: block;
+      margin: 10px 0;
+      font-weight: normal;
+    }
+
+    input[type="radio"] {
+      margin-right: 10px;
+    }
+    .place-order-btn {
+      background-color: #d38b64;
+      color: #000;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 25px;
+      font-size: 16px;
+      font-weight: 500;
+      cursor: pointer;
+      text-transform: uppercase;
+      transition: background-color 0.3s ease;
+    }
+
+    .place-order-btn:hover {
+      background-color: #c1794f;
+    }
+
+    .btn-container {
+      text-align: center;
+      margin-top: 40px;
+    }
+    th, td {
+  border-style: hidden;
+  margin-left:200px;
+}
+.table{
+    margin-left: 30px;
+    font-size:20px;
+}
+
+
+
+.socialmedia{
+  display: grid;
+  grid-template-columns: repeat(3,2fr);
+  margin-left:1200px;
+  height: 100px;
+  gap:30px;
+  
+  
+  
+}
+.play{
+  border:1px solid black;
+  width:300px;
+  border-radius: 12px;
+
+  
+}
+.play {
+      display: flex;
+      justify-content: space-between;
+      margin-left:12px;
+
+      
+
+    }
+    .play p{
+        margin-right: 100px;
+    }
+
+    .play img {
+      width: 60px;
+      height: auto;
+    }
+    .fle{
+      display: flex;
+      justify-content: space-between;
+      
+      
+      
+      
+    }
+    .fle h1{
+        font-size: 30px;
+    }
+    .app{
+      display: flex;
+      justify-content: space-between;
+      border:1px solid black;
+      border-radius: 12px;
+        width:300px;
+        
+
+    }
+.app p{
+    margin-right:100px;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  color: #000;
+}
+
+.contact-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.tagline {
+  font-weight: bold;
+  font-size: 1.2em;
+  margin: 10px 0 30px;
+}
+
+.contact-container {
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.contact-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: #d79573;
+  padding: 20px;
+  border-radius: 20px;
+  width: 250px;
+  box-sizing: border-box;
+}
+
+.card .icon {
+  font-size: 30px;
+  display: block;
+  margin-bottom: 10px;
+}
+.fle h1{
+    margin-left: 100px;
+}
